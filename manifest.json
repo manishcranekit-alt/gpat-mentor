@@ -1,0 +1,15 @@
+{
+  "name": "GPAT Mission Control",
+  "short_name": "GPAT Mentor",
+  "description": "Your AI mentor for a Top 100 GPAT rank.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#09090b",
+  "theme_color": "#7C6BE0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
